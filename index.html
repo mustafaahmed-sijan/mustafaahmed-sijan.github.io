@@ -1442,6 +1442,19 @@
         menu.setAttribute('aria-hidden', open ? 'false' : 'true');
       }
       burger.addEventListener('click', function () { setOpen(!body.classList.contains('is-open')); });
+      // Close mobile menu with Escape key
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && body.classList.contains('is-open')) {
+    setOpen(false);
+  }
+});
+
+// Close menu when a navigation link is selected
+menu.querySelectorAll('a').forEach(function (link) {
+  link.addEventListener('click', function () {
+    setOpen(false);
+  });
+});
 
       // ATS CV Modal controls
       var cvModal = document.getElementById('cv-modal');
