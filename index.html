@@ -661,7 +661,38 @@
   }
 }
 
-  
+  /* তোমার আগের সব CSS এখানে থাকবে */
+
+
+/* Mobile horizontal overflow fix */
+@media (max-width: 900px) {
+  body,
+  .content,
+  .section {
+    max-width: 100%;
+  }
+
+  .headline {
+    overflow-wrap: anywhere;
+  }
+
+  .project-card,
+  .skill-group,
+  .cv-card {
+    min-width: 0;
+  }
+
+  .contact-links a {
+    gap: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .visitor-stats {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+}
+</style>
   </style>
 </head>
 <body>
