@@ -1,0 +1,95 @@
+[
+  {
+    "title": "Classification of Terrorist Attack Severity",
+    "description": "Academic retrospective machine learning classification study using pre-incident characteristics. Covers data preprocessing, handling class imbalance, model comparison, and evaluation. This is an academic study—not real-time threat prediction or operational deployment.",
+    "result": "Project-reported results (not independently verified benchmarks): Random Forest Macro F1: 0.6005 · Tuned XGBoost Accuracy: 71.74%.",
+    "tags": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "SMOTE",
+      "Random Forest",
+      "XGBoost"
+    ],
+    "link": "https://github.com/mustafaahmed-sijan/terrorist-attack-severity-classification",
+    "linkLabel": "View Repository →",
+    "featured": true
+  },
+  {
+    "title": "BRAC University Coursework Archive",
+    "description": "A structured archive of university coursework, programming assignments, exercises, and learning materials from my BSc in CSE program.",
+    "result": "",
+    "tags": [
+      "Coursework",
+      "Assignments",
+      "CS Fundamentals"
+    ],
+    "link": "https://github.com/mustafaahmed-sijan/BRAC-UNIVERSITY",
+    "linkLabel": "View Repository →",
+    "featured": false
+  },
+  {
+    "title": "Fiz Air International",
+    "description": "Airline website frontend built with core web technologies, focused on clean layout structure and interactive presentation.",
+    "result": "",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "link": "https://mustafaahmed-sijan.github.io/fiz-air-international/",
+    "linkLabel": "Live Website →",
+    "featured": false
+  },
+  {
+    "title": "Catch the Diamonds!",
+    "description": "Interactive computer graphics game featuring real-time graphics programming and keyboard-driven gameplay.",
+    "result": "",
+    "tags": [
+      "Python",
+      "OpenGL",
+      "GLUT"
+    ],
+    "link": "https://github.com/mustafaahmed-sijan/BRAC-UNIVERSITY",
+    "linkLabel": "In BRAC University Archive →",
+    "featured": false
+  },
+  {
+    "title": "House in Rainfall",
+    "description": "Animated computer graphics scene featuring animated rainfall, day/night mode, brightness control, and keyboard interaction.",
+    "result": "",
+    "tags": [
+      "Python",
+      "OpenGL",
+      "GLUT"
+    ],
+    "link": "https://github.com/mustafaahmed-sijan/BRAC-UNIVERSITY",
+    "linkLabel": "In BRAC University Archive →",
+    "featured": false
+  },
+  {
+    "title": "Waiting Room Management System",
+    "description": "Patient queue and waiting-room management system implemented using a dummy-headed doubly circular linked list. Supports registration, serving patients, displaying the queue, cancellation, and reversing the line.",
+    "result": "",
+    "tags": [
+      "Java",
+      "Data Structures",
+      "Doubly Circular Linked List"
+    ],
+    "link": "",
+    "linkLabel": "Public source link pending confirmation",
+    "featured": false
+  },
+  {
+    "title": "Python Beginner Projects",
+    "description": "Practice projects covering core Python fundamentals, branching logic, and problem-solving exercises.",
+    "result": "",
+    "tags": [
+      "Python",
+      "Fundamentals"
+    ],
+    "link": "https://github.com/mustafaahmed-sijan/python-basic-project-branching-ii-",
+    "linkLabel": "View Repository →",
+    "featured": false
+  }
+]
