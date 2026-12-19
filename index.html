@@ -1437,11 +1437,30 @@
         var pct = docH > 0 ? Math.min(Math.max(y / docH, 0), 1) : 0;
 
         topbar.classList.toggle('is-scrolled', y > 40);
-        if (progress) progress.style.transform = 'scaleX(' + pct.toFixed(4) + ')';
-
+        if (progress) progress.style.transform = 'scaleX(' + pct.toFixed(4) + ')'; 
+              
         if (heroVideo && y < window.innerHeight * 1.2) {
-          heroVideo.style.transform = 'translateX(calc(-50% - calc(0.5 * var(--u)))) translateY(' + (y * 0.14).toFixed(1) + 'px)';
+          var isMobile = window.matchMedia(
+            '(max-width: 900px), (max-aspect-ratio: 11/10)'
+          ).matches;
+        
+          if (isMobile) {
+            // Mobile: keep video centered, apply only subtle vertical movement
+            heroVideo.style.transform =
+              'translateY(' + (y * 0.04).toFixed(1) + 'px)';
+          } else {
+            // Desktop: preserve original horizontal and vertical parallax
+            heroVideo.style.transform =
+              'translateX(calc(-50% - calc(0.5 * var(--u)))) translateY(' +
+              (y * 0.14).toFixed(1) + 'px)';
+          }
         }
+
+
+
+        
+
+       
         if (ambientVideo) {
           var shift = (pct - 0.5) * -48;
           ambientVideo.style.transform = 'scale(1.08) translate3d(0,' + shift.toFixed(1) + 'px,0)';
