@@ -10,6 +10,41 @@
   <!-- Lightweight icon framework: Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
   <style>
+    *, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img, video, canvas, svg {
+  max-width: 100%;
+}
+.container, .section, .hero, header, nav {
+  max-width: 100%;
+}
+
+@media (max-width: 1024px) {
+  nav, .nav-links {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  h1, .hero-title {
+    font-size: clamp(2rem, 8vw, 3.2rem);
+    line-height: 1.1;
+  }
+
+  .hero-actions, .btn-group {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}    
     :root {
       --ink: #fafafa;
       --muted: #a7a6a6;
