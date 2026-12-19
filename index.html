@@ -10,41 +10,7 @@
   <!-- Lightweight icon framework: Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
   <style>
-    *, *::before, *::after {
-  box-sizing: border-box;
-}
-
-html, body {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-}
-
-img, video, canvas, svg {
-  max-width: 100%;
-}
-.container, .section, .hero, header, nav {
-  max-width: 100%;
-}
-
-@media (max-width: 1024px) {
-  nav, .nav-links {
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-}
-
-@media (max-width: 768px) {
-  h1, .hero-title {
-    font-size: clamp(2rem, 8vw, 3.2rem);
-    line-height: 1.1;
-  }
-
-  .hero-actions, .btn-group {
-    flex-wrap: wrap;
-    width: 100%;
-  }
-}    
+   
     :root {
       --ink: #fafafa;
       --muted: #a7a6a6;
@@ -69,17 +35,7 @@ img, video, canvas, svg {
       :root { --u: calc(100dvh / 1058); }
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
 
-    html { scroll-behavior: smooth; background: var(--bg); }
-
-    body {
-      margin: 0; padding: 0; width: 100%; min-height: 100%;
-      overflow-x: hidden; background: var(--bg); color: var(--ink);
-      font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
-      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
-      text-rendering: geometricPrecision;
-    }
 
     a { color: inherit; text-decoration: none; }
     button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
@@ -645,6 +601,63 @@ img, video, canvas, svg {
       .modal-scroll { padding: 0 !important; background: #fff !important; overflow: visible !important; }
       .ats-paper { box-shadow: none !important; max-width: none !important; padding: 0 !important; }
     }
+    html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+@media (max-width: 1024px) {
+  .section { padding: 84px 24px; }
+  .about-grid, .cred-grid, .cv-panel, .contact-box { grid-template-columns: 1fr; gap: 28px; }
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exp-row { grid-template-columns: 1fr; gap: 14px; }
+}
+
+@media (max-aspect-ratio: 11/10), (max-width: 900px) {
+  :root {
+    --m: min(calc(100vw / 430), 1.34px);
+    --u: var(--m);
+  }
+
+  .transition-curtain,
+  .curtain-label {
+    display: none !important;
+  }
+
+  .stage {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 100dvh;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .plate-video {
+    inset: 0;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transform: none;
+    object-fit: cover;
+    object-position: 43% center;
+  }
+
+  .hero,
+  .section,
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  .edu-meta, .skills-grid, .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
   </style>
 </head>
 <body>
