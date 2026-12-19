@@ -658,6 +658,34 @@
     gap: 16px;
   }
 }
+    @media (max-aspect-ratio: 11/10), (max-width: 900px) {
+  .ambient-bg,
+  .ambient-bg::after,
+  #motion-canvas {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    max-width: 100% !important;
+    height: 100dvh !important;
+    left: 0 !important;
+    top: 0 !important;
+    transform: none !important;
+  }
+
+  #motion-canvas {
+    display: block !important;
+    opacity: 0.55 !important;
+  }
+
+  .ambient-video {
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    transform: none !important;
+    object-fit: cover !important;
+  }
+}
+    
   </style>
 </head>
 <body>
